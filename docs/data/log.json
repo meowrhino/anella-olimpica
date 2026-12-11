@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastrun": "2026-12-10T19:18:43.827Z",
+    "lastrun": "2026-12-11T20:32:19.025Z",
     "fuente": "estadiolimpic.barcelona",
     "eventos": 8
   },
@@ -1893,7 +1893,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-12": {
       "evento": {
@@ -1903,7 +1903,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-13": {
       "evento": {
@@ -1913,7 +1913,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-14": {
       "evento": {
@@ -1923,7 +1923,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-15": {
       "evento": {
@@ -1933,7 +1933,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-16": {
       "evento": {
@@ -1943,7 +1943,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     },
     "2026-12-17": {
       "evento": {
@@ -1953,7 +1953,17 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-10T19:18:43.827Z"
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
+    },
+    "2026-12-18": {
+      "evento": {
+        "hayEvento": true,
+        "nombre": "Amaral",
+        "recinto": "Palau Sant Jordi",
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2026-12-11T20:32:19.025Z"
     }
   }
 }
