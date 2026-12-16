@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastrun": "2026-12-14T20:29:55.777Z",
+    "lastrun": "2026-12-16T00:04:11.825Z",
     "fuente": "estadiolimpic.barcelona",
     "eventos": 9
   },
@@ -1943,7 +1943,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     },
     "2026-12-17": {
       "evento": {
@@ -1953,7 +1953,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     },
     "2026-12-18": {
       "evento": {
@@ -1963,7 +1963,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     },
     "2026-12-19": {
       "evento": {
@@ -1973,7 +1973,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     },
     "2026-12-20": {
       "evento": {
@@ -1983,7 +1983,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     },
     "2026-12-21": {
       "evento": {
@@ -1993,7 +1993,27 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-14T20:29:55.777Z"
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
+    },
+    "2026-12-22": {
+      "evento": {
+        "hayEvento": true,
+        "nombre": "Antonio Orozco",
+        "recinto": "Palau Sant Jordi",
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
+    },
+    "2026-12-23": {
+      "evento": {
+        "hayEvento": true,
+        "nombre": "L’última gran festa de l'any",
+        "recinto": "Palau Sant Jordi",
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2026-12-16T00:04:11.825Z"
     }
   }
 }
