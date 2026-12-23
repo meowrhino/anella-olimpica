@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastrun": "2026-12-22T11:04:47.984Z",
+    "lastrun": "2026-12-23T11:14:16.639Z",
     "fuente": "estadiolimpic.barcelona",
     "eventos": 7
   },
@@ -2013,7 +2013,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-24": {
       "evento": {
@@ -2023,7 +2023,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-25": {
       "evento": {
@@ -2033,7 +2033,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-26": {
       "evento": {
@@ -2043,7 +2043,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-27": {
       "evento": {
@@ -2053,7 +2053,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-28": {
       "evento": {
@@ -2063,7 +2063,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     },
     "2026-12-29": {
       "evento": {
@@ -2073,7 +2073,17 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-22T11:04:47.984Z"
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
+    },
+    "2026-12-30": {
+      "evento": {
+        "hayEvento": true,
+        "nombre": "OBK",
+        "recinto": "Sant Jordi Club",
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2026-12-23T11:14:16.639Z"
     }
   }
 }
