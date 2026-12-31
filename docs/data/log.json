@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastrun": "2026-12-30T11:36:44.788Z",
+    "lastrun": "2026-12-31T11:58:11.063Z",
     "fuente": "estadiolimpic.barcelona",
     "eventos": 7
   },
@@ -2093,7 +2093,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-01": {
       "evento": {
@@ -2103,7 +2103,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-02": {
       "evento": {
@@ -2113,7 +2113,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-03": {
       "evento": {
@@ -2123,7 +2123,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-04": {
       "evento": {
@@ -2133,7 +2133,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-05": {
       "evento": {
@@ -2143,7 +2143,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     },
     "2027-01-06": {
       "evento": {
@@ -2153,7 +2153,17 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2026-12-30T11:36:44.788Z"
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
+    },
+    "2027-01-07": {
+      "evento": {
+        "hayEvento": false,
+        "nombre": null,
+        "recinto": null,
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2026-12-31T11:58:11.063Z"
     }
   }
 }
