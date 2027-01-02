@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastrun": "2027-01-01T12:15:53.932Z",
+    "lastrun": "2027-01-02T11:09:20.048Z",
     "fuente": "estadiolimpic.barcelona",
     "eventos": 7
   },
@@ -2113,7 +2113,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-03": {
       "evento": {
@@ -2123,7 +2123,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-04": {
       "evento": {
@@ -2133,7 +2133,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-05": {
       "evento": {
@@ -2143,7 +2143,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-06": {
       "evento": {
@@ -2153,7 +2153,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-07": {
       "evento": {
@@ -2163,7 +2163,7 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     },
     "2027-01-08": {
       "evento": {
@@ -2173,7 +2173,17 @@
         "afectaExplanada": false
       },
       "scrapeOk": true,
-      "ultimaActualizacion": "2027-01-01T12:15:53.932Z"
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
+    },
+    "2027-01-09": {
+      "evento": {
+        "hayEvento": true,
+        "nombre": "Hakuna",
+        "recinto": "Palau Sant Jordi",
+        "afectaExplanada": false
+      },
+      "scrapeOk": true,
+      "ultimaActualizacion": "2027-01-02T11:09:20.048Z"
     }
   }
 }
